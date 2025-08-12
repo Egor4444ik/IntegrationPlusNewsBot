@@ -1,0 +1,10 @@
+fastapi
+aiogram
+pydantic-settings
+pydantic
+asyncpg
+sqlalchemy
+alembic
+playwright
+dateparser
+psycopg2
